@@ -1,0 +1,141 @@
+{
+  "runs": 190,
+  "rules": {
+    "n": 190,
+    "accuracy": 1.0,
+    "accuracy_ci95": [
+      0.9802,
+      1.0
+    ],
+    "macro_f1": 1.0,
+    "localisation_accuracy": 1.0
+  },
+  "cv": {
+    "logs_only": {
+      "n": 120,
+      "accuracy": 0.8083,
+      "accuracy_ci95": [
+        0.7288,
+        0.8688
+      ],
+      "macro_f1": 0.8024,
+      "top3": 0.9833,
+      "mrr": 0.8847,
+      "folds": 5
+    },
+    "k8s_only": {
+      "n": 120,
+      "accuracy": 0.7167,
+      "accuracy_ci95": [
+        0.6303,
+        0.7896
+      ],
+      "macro_f1": 0.6822,
+      "top3": 0.9167,
+      "mrr": 0.8236,
+      "folds": 5
+    },
+    "logs+k8s": {
+      "n": 120,
+      "accuracy": 1.0,
+      "accuracy_ci95": [
+        0.969,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "top3": 1.0,
+      "mrr": 1.0,
+      "folds": 5
+    }
+  },
+  "holdout": {
+    "logs_only": {
+      "n": 70,
+      "accuracy": 0.4714,
+      "accuracy_ci95": [
+        0.359,
+        0.5868
+      ],
+      "macro_f1": 0.3346,
+      "top3": 0.6429,
+      "mrr": 0.593
+    },
+    "k8s_only": {
+      "n": 70,
+      "accuracy": 0.7143,
+      "accuracy_ci95": [
+        0.5995,
+        0.8068
+      ],
+      "macro_f1": 0.625,
+      "top3": 0.8571,
+      "mrr": 0.7976
+    },
+    "logs+k8s": {
+      "n": 70,
+      "accuracy": 0.9,
+      "accuracy_ci95": [
+        0.8077,
+        0.9507
+      ],
+      "macro_f1": 0.8077,
+      "top3": 1.0,
+      "mrr": 0.95
+    },
+    "rules": {
+      "n": 70,
+      "accuracy": 1.0,
+      "accuracy_ci95": [
+        0.948,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "localisation_accuracy": 1.0
+    }
+  },
+  "holdout_ba": {
+    "logs_only": {
+      "n": 70,
+      "accuracy": 0.2857,
+      "accuracy_ci95": [
+        0.1932,
+        0.4005
+      ],
+      "macro_f1": 0.1837,
+      "top3": 0.7,
+      "mrr": 0.5269
+    },
+    "k8s_only": {
+      "n": 70,
+      "accuracy": 0.8571,
+      "accuracy_ci95": [
+        0.7566,
+        0.9205
+      ],
+      "macro_f1": 0.8095,
+      "top3": 1.0,
+      "mrr": 0.9048
+    },
+    "logs+k8s": {
+      "n": 70,
+      "accuracy": 0.9286,
+      "accuracy_ci95": [
+        0.8434,
+        0.9691
+      ],
+      "macro_f1": 0.9238,
+      "top3": 1.0,
+      "mrr": 0.9643
+    },
+    "rules": {
+      "n": 70,
+      "accuracy": 1.0,
+      "accuracy_ci95": [
+        0.948,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "localisation_accuracy": 1.0
+    }
+  }
+}

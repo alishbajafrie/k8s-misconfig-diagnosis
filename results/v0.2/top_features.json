@@ -1,0 +1,122 @@
+{
+  "F00": [
+    "logs_text:<svc> http",
+    "logs_text:get <svc>",
+    "logs_text:<n>",
+    "logs_text:<n> <n>",
+    "logs_text:<n> info",
+    "logs_text:<ts> get",
+    "logs_text:http <n>",
+    "logs_text:info <ip>"
+  ],
+  "F01": [
+    "symptom:lg_error_rate",
+    "logs_text:failed",
+    "logs_text:connection",
+    "logs_text:<svc> port",
+    "logs_text:host <svc>",
+    "logs_text:port <n>",
+    "logs_text:port",
+    "logs_text:host"
+  ],
+  "F02": [
+    "symptom:lg_p50_ms",
+    "logs_text:cache <n>",
+    "logs_text:service not",
+    "logs_text:or service",
+    "logs_text:unavailable error",
+    "logs_text:not known",
+    "logs_text:name or",
+    "logs_text:or"
+  ],
+  "F03": [
+    "k8s_state:event_BackOff",
+    "k8s_state:probe_readiness_refused",
+    "k8s_state:event_Unhealthy",
+    "k8s_state:restarts_max",
+    "k8s_state:restarts_total",
+    "k8s_state:terminated_Error",
+    "k8s_state:waiting_CrashLoopBackOff",
+    "symptom:lg_p95_ms"
+  ],
+  "F04": [
+    "k8s_state:event_BackOff",
+    "k8s_state:restarts_max",
+    "k8s_state:restarts_total",
+    "k8s_state:terminated_OOMKilled",
+    "symptom:lg_p95_ms",
+    "k8s_state:waiting_CrashLoopBackOff",
+    "k8s_state:pods_not_ready",
+    "k8s_text:<n> <n>"
+  ],
+  "F05": [
+    "k8s_state:probe_readiness_http_status",
+    "k8s_state:event_Unhealthy",
+    "logs_text:readyz http",
+    "logs_text:readyz",
+    "logs_text:get readyz",
+    "symptom:lg_p95_ms",
+    "symptom:lg_requests",
+    "k8s_state:pods_not_ready"
+  ],
+  "F06": [
+    "k8s_state:probe_liveness_refused",
+    "k8s_state:event_Unhealthy",
+    "k8s_state:terminated_Error",
+    "k8s_state:restarts_total",
+    "k8s_state:restarts_max",
+    "k8s_text:<ip>",
+    "k8s_text:health dial",
+    "k8s_text:liveness"
+  ],
+  "F07": [
+    "k8s_state:event_Failed",
+    "k8s_state:waiting_ImagePullBackOff",
+    "symptom:lg_p95_ms",
+    "k8s_state:pods_not_ready",
+    "k8s_state:services_no_ready_endpoints",
+    "k8s_text:app <n>",
+    "k8s_text:to",
+    "k8s_text:app"
+  ],
+  "F08": [
+    "k8s_state:services_no_endpoints_at_all",
+    "k8s_state:services_no_ready_endpoints",
+    "symptom:lg_p95_ms",
+    "symptom:lg_error_rate",
+    "logs_text:get ready",
+    "logs_text:ready http",
+    "logs_text:ready",
+    "logs_text:connection"
+  ],
+  "F09": [
+    "k8s_state:probe_readiness_http_status",
+    "k8s_state:event_Unhealthy",
+    "symptom:lg_error_rate",
+    "logs_text:failed connection",
+    "k8s_state:probe_readiness_timeout",
+    "logs_text:ip",
+    "logs_text:that host",
+    "logs_text:accepting"
+  ],
+  "F10": [
+    "k8s_state:probe_readiness_refused",
+    "k8s_state:probe_liveness_refused",
+    "k8s_state:event_Unhealthy",
+    "symptom:lg_p95_ms",
+    "k8s_state:pods_not_ready",
+    "k8s_text:<ip>",
+    "k8s_state:services_no_ready_endpoints",
+    "k8s_text:tcp <ip>"
+  ],
+  "F11": [
+    "symptom:lg_p95_ms",
+    "logs_text:read",
+    "logs_text:unavailable timeout",
+    "logs_text:timeout connecting",
+    "logs_text:server info",
+    "logs_text:out read",
+    "logs_text:<n> read",
+    "logs_text:readtimeout"
+  ]
+}
